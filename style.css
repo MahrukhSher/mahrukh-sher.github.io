@@ -929,7 +929,6 @@ footer {
   .featured-project.reverse { grid-template-columns: 1fr; }
   .featured-project.reverse .fp-content { order: 1; }
   .featured-project.reverse .fp-visual { order: 2; }
-  .fp-visual { display: none; }
   .skills-grid { grid-template-columns: repeat(2,1fr); }
   #contact .section-container { grid-template-columns: 1fr; }
   .contact-visual { display: none; }
@@ -943,6 +942,12 @@ footer {
   .proj-grid { grid-template-columns: 1fr; }
   .edu-item { flex-wrap: wrap; gap: 0.5rem; }
   footer { flex-direction: column; gap: 0.5rem; text-align: center; }
+  
+  /* Adjust phone mockups for mobile */
+  .phone-mockup {
+    width: 180px;
+    height: 380px;
+  }
 }
 
 /* ── FOCUS ── */
