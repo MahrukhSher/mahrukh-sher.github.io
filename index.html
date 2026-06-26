@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahrukh Sher | Developer Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cursor-active">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-bar">
+        <div class="preloader-fill" id="preloaderFill"></div>
+      </div>
+      <p class="preloader-text">LOADING PORTFOLIO<span class="dots"></span></p>
+    </div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="bg-canvas"></canvas>
+  
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-label" id="cursorLabel"></div>
+
+  <!-- Navigation -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">M<span>S</span></a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link active">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about" class="mob-link"><span>01</span>About</a></li>
+      <li><a href="#projects" class="mob-link"><span>02</span>Projects</a></li>
+      <li><a href="#experience" class="mob-link"><span>03</span>Experience</a></li>
+      <li><a href="#skills" class="mob-link"><span>04</span>Skills</a></li>
+      <li><a href="#contact" class="mob-link"><span>05</span>Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <p class="hero-tag">Welcome to my portfolio</p>
+      <div class="hero-name-wrap">
+        <h1 class="hero-name">
+          Mahrukh
+          <span class="italic">Sher</span>
+        </h1>
+      </div>
+      <div class="hero-role-wrap">
+        <p class="hero-role" id="typewriter">
+          <span class="tw-text"></span><span class="caret">|</span>
+        </p>
+      </div>
+      <p class="hero-desc">
+        Building <em>full-stack systems</em> & <em>cross‑platform apps</em> with real impact.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-glow big-btn">View My Work</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-track">
+        <div class="scroll-thumb"></div>
+      </div>
+      <span>SCROLL DOWN</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="section-tag">About Me <span>—</span></p>
+          <h2 class="section-title">I build things<br>that <em>work</em>.</h2>
+          <p>
+            I'm a Computer Science graduate from <strong>NUML Islamabad</strong> specializing in
+            full‑stack web development and cross‑platform mobile applications.
+          </p>
+          <p>
+            My biggest achievement: building the <strong>Virtual Cargo Agent Portal</strong> for
+            <strong>Pakistan International Airlines (PIA)</strong> — a real‑world system replacing
+            paper workflows with digital efficiency.
+          </p>
+          <div class="about-stats">
+            <div class="stat-box" data-reveal>
+              <strong>BSCS</strong>
+              <span>NUML, 2026</span>
+            </div>
+            <div class="stat-box" data-reveal data-delay="100">
+              <strong>1 Yr</strong>
+              <span>At PIA</span>
+            </div>
+            <div class="stat-box" data-reveal data-delay="200">
+              <strong>10 Wk</strong>
+              <span>Internship</span>
+            </div>
+            <div class="stat-box" data-reveal data-delay="300">
+              <strong>6+</strong>
+              <span>Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-container">
+      <p class="section-tag" data-reveal>Featured Work <span>—</span></p>
+      <h2 class="section-title" data-reveal>Things I've Built</h2>
+      <p class="section-sub" data-reveal>Real systems. Real deployment. Real impact.</p>
+
+      <!-- PIA Cargo Project -->
+      <div class="featured-project" data-reveal>
+        <div class="fp-number">01</div>
+        <div class="fp-content">
+          <span class="fp-type">Industry Collaboration · Final Year Project</span>
+          <h3>Virtual Cargo Agent Portal</h3>
+          <p class="fp-org">Pakistan International Airlines (PIA) · PIACL Islamabad</p>
+          <p class="fp-desc">
+            A complete domestic cargo digitization system built from scratch in direct
+            collaboration with PIA's ICT Department. Replaced 100% paper‑based workflows
+            with an integrated web portal & mobile app.
+          </p>
+          <ul class="fp-bullets">
+            <li>MVC backend with PHP + CodeIgniter 4 + RBAC + token auth</li>
+            <li>Cross‑platform Flutter mobile app (Android/iOS) with real‑time tracking</li>
+            <li>End‑to‑end SDLC from requirements to documentation handover</li>
+          </ul>
+          <div class="fp-chips">
+            <span>PHP</span><span>CodeIgniter 4</span><span>Flutter</span><span>Dart</span><span>MySQL</span>
+          </div>
+        </div>
+        <div class="fp-visual">
+          <div class="screenshots-container" id="piaPhone">
+            <div class="phone-mockup">
+              <img src="assets/pia-landing.jpg" alt="PIA Landing Page" class="screenshot-img">
+            </div>
+            <div class="phone-mockup" style="transform: translateX(-30px) scale(0.9); opacity: 0.8;">
+              <img src="assets/pia-cargo-manager.jpg" alt="PIA Cargo Manager Page" class="screenshot-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Task Manager Project -->
+      <div class="featured-project reverse" data-reveal data-delay="100">
+        <div class="fp-number">02</div>
+        <div class="fp-content">
+          <span class="fp-type">Mobile App · Cross Platform</span>
+          <h3>TaskFlow</h3>
+          <p class="fp-org">Personal Project · Flutter</p>
+          <p class="fp-desc">
+            A beautiful, intuitive task management application with local persistence,
+            priority levels, progress tracking, and smooth animations.
+          </p>
+          <ul class="fp-bullets">
+            <li>Flutter cross‑platform app (Android/iOS)</li>
+            <li>Local storage for persistent task data</li>
+            <li>Priority levels & progress dashboard</li>
+          </ul>
+          <div class="fp-chips">
+            <span>Flutter</span><span>Dart</span><span>Local Storage</span>
+          </div>
+        </div>
+        <div class="fp-visual">
+          <div class="screenshots-container" id="taskMockup">
+            <div class="phone-mockup">
+              <img src="assets/taskflow-new-task.jpg" alt="TaskFlow New Task Screen" class="screenshot-img">
+            </div>
+            <div class="phone-mockup" style="transform: translateX(-30px) scale(0.9); opacity: 0.8;">
+              <img src="assets/taskflow-home.jpg" alt="TaskFlow Home Screen" class="screenshot-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Projects Grid -->
+      <div class="proj-grid">
+        <div class="proj-card" data-reveal>
+          <div class="pc-top">
+            <span class="pc-icon">🛍️</span>
+            <span class="pc-badge">ASP.NET</span>
+          </div>
+          <h4>Online Makeup Store</h4>
+          <p>Full e‑commerce management system with 3‑tier architecture, product catalog, shopping cart, order tracking, and admin dashboard.</p>
+          <div class="pc-chips">
+            <span>C#</span><span>ASP.NET</span><span>SQL Server</span>
+          </div>
+          <div class="pc-hover-line"></div>
+        </div>
+        <div class="proj-card" data-reveal data-delay="100">
+          <div class="pc-top">
+            <span class="pc-icon">⌚</span>
+            <span class="pc-badge">HTML/CSS/JS</span>
+          </div>
+          <h4>Watch Store Website</h4>
+          <p>Responsive multi‑page storefront with SEO optimization, live hosting, domain configuration, and Google Ads integration.</p>
+          <div class="pc-chips">
+            <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>SEO</span>
+          </div>
+          <div class="pc-hover-line"></div>
+        </div>
+        <div class="proj-card" data-reveal data-delay="200">
+          <div class="pc-top">
+            <span class="pc-icon">🎓</span>
+            <span class="pc-badge">C++</span>
+          </div>
+          <h4>University Management System</h4>
+          <p>Menu‑driven C++ system with file handling for persistent storage of students, faculty, and course records with full CRUD operations.</p>
+          <div class="pc-chips">
+            <span>C++</span><span>File Handling</span>
+          </div>
+          <div class="pc-hover-line"></div>
+        </div>
+        <div class="proj-card" data-reveal data-delay="300">
+          <div class="pc-top">
+            <span class="pc-icon">🥐</span>
+            <span class="pc-badge">Java</span>
+          </div>
+          <h4>Bakery Shop Management System</h4>
+          <p>Advanced OOP course project managing bakery items, customer orders, and sales using classes, inheritance, and polymorphism.</p>
+          <div class="pc-chips">
+            <span>Java</span><span>OOP</span>
+          </div>
+          <div class="pc-hover-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="section-container">
+      <p class="section-tag" data-reveal>Experience <span>—</span></p>
+      <h2 class="section-title" data-reveal>Where I've Worked</h2>
+
+      <div class="exp-timeline">
+        <div class="exp-item" data-reveal>
+          <div class="exp-dot"></div>
+          <p class="exp-date">Jun 2025 — Apr 2026</p>
+          <div class="exp-body">
+            <div class="exp-header">
+              <h3>Software Developer</h3>
+              <span class="exp-company">PIA · PIACL Islamabad</span>
+            </div>
+            <p class="exp-role-label">Web & App Developer · Final Year Project</p>
+            <p>Led end‑to‑end development of the Virtual Cargo Agent Portal under PIA's Senior IT Officer. Architected the full system — database schema, API structure, UI/UX wireframes — then built the CodeIgniter 4 backend and Flutter mobile app.</p>
+            <div class="exp-chips">
+              <span>PHP</span><span>CodeIgniter 4</span><span>Flutter</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item" data-reveal data-delay="100">
+          <div class="exp-dot"></div>
+          <p class="exp-date">Jun — Aug 2025</p>
+          <div class="exp-body">
+            <div class="exp-header">
+              <h3>Full Stack Developer Intern</h3>
+              <span class="exp-company">PIA ICT Department</span>
+            </div>
+            <p class="exp-role-label">10 Weeks Internship</p>
+            <p>Worked on front‑end & back‑end development in PIA's ICT Department. Built and modified web application features in a professional enterprise environment, following version control workflows and documentation standards.</p>
+            <div class="exp-chips">
+              <span>HTML/CSS</span><span>JavaScript</span><span>jQuery</span><span>PHP</span><span>CodeIgniter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-container">
+      <p class="section-tag" data-reveal>Skills <span>—</span></p>
+      <h2 class="section-title" data-reveal>What I Know</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-reveal>
+          <span class="sk-icon">⚡</span>
+          <h4>Languages</h4>
+          <div class="sk-tags">
+            <span>C++</span><span>Java</span><span>C#</span><span>PHP</span><span>Dart</span><span>JavaScript</span><span>SQL</span>
+          </div>
+        </div>
+        <div class="skill-card" data-reveal data-delay="100">
+          <span class="sk-icon">🔧</span>
+          <h4>Frameworks</h4>
+          <div class="sk-tags">
+            <span>Flutter</span><span>CodeIgniter 4</span><span>ASP.NET</span><span>Bootstrap</span>
+          </div>
+        </div>
+        <div class="skill-card" data-reveal data-delay="200">
+          <span class="sk-icon">🌐</span>
+          <h4>Web & APIs</h4>
+          <div class="sk-tags">
+            <span>HTML</span><span>CSS</span><span>REST APIs</span><span>JSON</span><span>jQuery</span><span>MVC</span>
+          </div>
+        </div>
+        <div class="skill-card" data-reveal data-delay="100">
+          <span class="sk-icon">🗄️</span>
+          <h4>Databases</h4>
+          <div class="sk-tags">
+            <span>MySQL</span><span>SQL Server</span><span>Firebase</span>
+          </div>
+        </div>
+        <div class="skill-card" data-reveal data-delay="200">
+          <span class="sk-icon">📐</span>
+          <h4>Concepts</h4>
+          <div class="sk-tags">
+            <span>RBAC</span><span>Auth & Sessions</span><span>SDLC</span><span>OOP</span><span>3‑Tier Arch</span>
+          </div>
+        </div>
+        <div class="skill-card" data-reveal data-delay="300">
+          <span class="sk-icon">🛠️</span>
+          <h4>Tools</h4>
+          <div class="sk-tags">
+            <span>VS Code</span><span>Visual Studio</span><span>Git</span><span>MS Office</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="section-container">
+      <p class="section-tag" data-reveal>Education <span>—</span></p>
+      <h2 class="section-title" data-reveal>Background</h2>
+
+      <div class="edu-list">
+        <div class="edu-item" data-reveal>
+          <span class="edu-year">2022 — 2026</span>
+          <div class="edu-body">
+            <strong>BSc Computer Science (BSCS)</strong>
+            <span>National University of Modern Languages · Islamabad</span>
+          </div>
+        </div>
+        <div class="edu-item" data-reveal data-delay="100">
+          <span class="edu-year">2020 — 2022</span>
+          <div class="edu-body">
+            <strong>Intermediate (FSc) — Pre‑Medical</strong>
+            <span>Punjab Group of Colleges · Rawalpindi Cantt</span>
+          </div>
+          <span class="edu-grade">Grade A</span>
+        </div>
+        <div class="edu-item" data-reveal data-delay="200">
+          <span class="edu-year">2018 — 2020</span>
+          <div class="edu-body">
+            <strong>Matriculation (SSC)</strong>
+            <span>Mr. Cabin Public High School · Rawalpindi</span>
+          </div>
+          <span class="edu-grade">Grade A+</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="contact-left">
+        <p class="section-tag" data-reveal>Contact <span>—</span></p>
+        <h2 class="section-title contact-title" data-reveal>Let's work<br><em>together</em>.</h2>
+        <p class="contact-sub" data-reveal>
+          I'm open to full‑time software engineering roles, graduate programs, and
+          collaborative projects. If you'd like to talk about my work at PIA or
+          explore opportunities — I'd love to hear from you.
+        </p>
+        <a href="mailto:mahrukhsher788@gmail.com" class="btn-glow big-btn" data-reveal>
+          mahrukhsher788@gmail.com
+        </a>
+        <div class="contact-links" data-reveal data-delay="100">
+          <a href="tel:+923460552263" class="clink">
+            📞 +92 346 055 2263
+          </a>
+          <a href="https://www.linkedin.com/in/mahrukh-sher-604976384" target="_blank" rel="noopener" class="clink">
+            💼 linkedin.com/in/mahrukh-sher-604976384
+          </a>
+        </div>
+      </div>
+      <div class="contact-visual">
+        <div class="contact-globe"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span>© 2026 Mahrukh Sher · Islamabad, Pakistan</span>
+    <span>Built with HTML, CSS, JS & Three.js</span>
+  </footer>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
